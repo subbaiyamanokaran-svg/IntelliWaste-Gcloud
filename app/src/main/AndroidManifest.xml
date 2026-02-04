@@ -23,7 +23,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyC3n3HMTmZAY4ByspuINEYI-qJqiSOmC6g"/>
+            android:value="yourapikeyhere"/>
 
         <!-- 🔥 REQUIRED FOR CAMERA -->
         <provider
